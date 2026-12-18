@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WiDS Inspire 2026 | Women in Data Science | KLE Tech</title>
+  <meta name="description" content="WiDS Inspire 2026: Women in Data Science (WiDS) at KLE Technological University, 22 December 2026" />
+  <link rel="icon" href="https://widskle.vercel.app/branding/wids-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#event">Skip to event details</a>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="WiDS KLE Tech – back to start">
+        <img class="brand-wids" src="https://widskle.vercel.app/branding/wids-hubballi-logo-light.png" alt="Women in Data Science Worldwide, Hubballi logo" />
+        <img class="brand-kle" src="https://widskle.vercel.app/branding/kletech-logo.png" alt="KLE Technological University logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <a href="#top" data-section="top">Home</a>
+        <a href="#event" data-section="event">Event</a>
+        <a href="#committee" data-section="committee">Committee</a>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSck5konhhinsWqsevjd_uT1TSxP0O97c86Z_Bv26lVUZH3sow/viewform?usp=dialog" target="_blank" rel="noopener">
+        <span>Register Now ↗</span>
+      </a>
+
+      <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#top">Home</a>
+      <a href="#event">Event</a>
+      <a href="#committee">Committee</a>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSck5konhhinsWqsevjd_uT1TSxP0O97c86Z_Bv26lVUZH3sow/viewform?usp=dialog" target="_blank" rel="noopener"><span>Register Now ↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-label="WiDS Inspire 2026">
+      <div class="hero-aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+      <!-- Floating info cards (event facts) -->
+      <div class="float-card fc-1" aria-hidden="true">
+        <div class="fc-label">Eligibility</div>
+        <div class="fc-value">Grades 7, 8 and 9</div>
+        <svg class="fc-spark" width="150" height="30" viewBox="0 0 150 30" fill="none">
+          <path d="M2 26 C22 24, 30 16, 50 18 C70 20, 80 8, 100 10 C118 12, 130 3, 148 4" stroke="url(#sparkGrad)" stroke-width="2.4" stroke-linecap="round"/>
+          <defs><linearGradient id="sparkGrad" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+        </svg>
+      </div>
+      <div class="float-card fc-2" aria-hidden="true">
+        <div class="fc-label">Participation Fee</div>
+        <div class="fc-value">Free</div>
+        <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="float-card fc-3" aria-hidden="true">
+        <div class="fc-date">22</div>
+        <div>
+          <div class="fc-label">Tuesday, 22 December 2026</div>
+          <div class="fc-strong">9:30 AM – 2:00 PM IST</div>
+        </div>
+      </div>
+      <div class="float-card fc-4" aria-hidden="true">
+        <div class="fc-label">Registration Deadline</div>
+        <div class="fc-strong">20 December 2026</div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title reveal visible delay-1">
+          Discover the World of <span class="text-gradient">Data Science &amp; Artificial Intelligence!</span>
+        </h1>
+
+        <p class="hero-subtitle reveal visible delay-2">
+          Think Beyond Technology &ndash; Discover the Human Edge of AI!
+        </p>
+
+        <div class="hero-when reveal visible delay-2">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tuesday, 22 December 2026</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>9:30 AM &ndash; 2:00 PM IST</span>
+        </div>
+
+        <div class="hero-actions reveal visible delay-3">
+          <a class="btn btn-primary btn-lg magnetic" href="https://docs.google.com/forms/d/e/1FAIpQLSck5konhhinsWqsevjd_uT1TSxP0O97c86Z_Bv26lVUZH3sow/viewform?usp=dialog" target="_blank" rel="noopener"><span>Register now ↗</span></a>
+          <a class="btn btn-secondary btn-lg magnetic" href="#event"><span>Event ↓</span></a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
+    </section>
+
+    <!-- ==================== TAG MARQUEE ==================== -->
+    <div class="tag-marquee" aria-label="Themes">
+      <div class="marquee-track">
+        <span>Emotional &amp; Ethical Reasoning</span><i></i><span>Creativity &amp; Innovation</span><i></i><span>Leadership &amp; Social Influence</span><i></i><span aria-hidden="true">Emotional &amp; Ethical Reasoning</span><i></i><span aria-hidden="true">Creativity &amp; Innovation</span><i></i><span aria-hidden="true">Leadership &amp; Social Influence</span><i></i><span aria-hidden="true">Emotional &amp; Ethical Reasoning</span><i></i><span aria-hidden="true">Creativity &amp; Innovation</span><i></i><span aria-hidden="true">Leadership &amp; Social Influence</span><i></i>
+        <span aria-hidden="true">Emotional &amp; Ethical Reasoning</span><i></i><span aria-hidden="true">Creativity &amp; Innovation</span><i></i><span aria-hidden="true">Leadership &amp; Social Influence</span><i></i><span aria-hidden="true">Emotional &amp; Ethical Reasoning</span><i></i><span aria-hidden="true">Creativity &amp; Innovation</span><i></i><span aria-hidden="true">Leadership &amp; Social Influence</span><i></i><span aria-hidden="true">Emotional &amp; Ethical Reasoning</span><i></i><span aria-hidden="true">Creativity &amp; Innovation</span><i></i><span aria-hidden="true">Leadership &amp; Social Influence</span><i></i>
+      </div>
+    </div>
+
+    <!-- ==================== INTRO + ABOUT ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="intro-lead reveal">
+          <p>The Department of Computer Science and Engineering, KLE Technological University, Hubballi, invites students of Grades 7, 8 and 9 to participate in <strong>WiDS Inspire 2026</strong>, an exciting learning experience introducing young minds to Data Science and Artificial Intelligence.</p>
+          <p>Based on the <strong>WiDS Human Edge&trade; Curriculum</strong>, this programme offers students an opportunity to explore how data and Generative AI (GenAI) can be used to understand and address real-world challenges through interactive, hands-on activities.</p>
+        </div>
+
+        <div class="split">
+          <div class="split-head reveal">
+            <div class="kicker">About WiDS Inspire</div>
+            <h2 class="section-title left statement">WiDS Inspire aims to spark curiosity about Data Science and AI among school students while nurturing the essential human skills needed in an AI-driven world.</h2>
+          </div>
+          <div class="split-body reveal delay-1">
+            <p>As part of this experience, students will work with authentic wildfire emergency response data provided by WatchDuty and explore how data and AI can help us understand real-world situations and their impact on communities.</p>
+            <div class="callout">
+              <div class="callout-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+              <p>No prior programming or technical knowledge is required. Just bring your curiosity and enthusiasm to learn!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY WIDS INSPIRE ==================== -->
+    <section id="why" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">Why WiDS Inspire?</div>
+          <p class="section-desc large">Most technical programs begin with tools, but WiDS Inspire pairs those tools with reasoning as the primary driver. Learners are guided to see how data connects to people, choices and consequences.</p>
+        </div>
+
+        <ul class="check-list reveal">
+          <li>Show how reasoning applies at each stage of data science.</li>
+          <li>Strengthen ethical clarity and communication alongside technical practice.</li>
+        </ul>
+
+        <div class="journey reveal">
+          <div class="journey-card tilt">
+            <div class="journey-label">Data science begins with</div>
+            <div class="journey-value">Human judgment</div>
+          </div>
+          <div class="journey-flow" aria-hidden="true"><span></span></div>
+          <div class="journey-card tilt end">
+            <div class="journey-label">Data science ends with</div>
+            <div class="journey-value">Human impact</div>
+          </div>
+        </div>
+
+        <div class="past-events reveal">
+          <div>
+            <div class="kicker">Past events</div>
+            <h3>Past events</h3>
+          </div>
+          <a class="past-link" href="https://wids.kletech.ac.in/#home" target="_blank" rel="noopener">
+            WiDS Workshop 2024 <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== THE EVENT ==================== -->
+    <section id="event" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">The Event</div>
+          <h2 class="section-title">WiDS Inspire 2026</h2>
+          <div class="focus-chip"><span>Focus</span>AI-powered wildfire data analysis</div>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail tilt reveal">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+            <div class="detail-label">Date</div>
+            <div class="detail-value">Tuesday, 22 December 2026</div>
+          </div>
+          <div class="detail tilt reveal delay-1">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div class="detail-label">Time</div>
+            <div class="detail-value">9:30 AM &ndash; 2:00 PM IST</div>
+          </div>
+          <div class="detail tilt reveal delay-2">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="detail-label">Venue</div>
+            <div class="detail-value">C-Lite Building, KLE Technological University, Hubballi</div>
+          </div>
+          <div class="detail tilt reveal">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+            <div class="detail-label">Participation Fee</div>
+            <div class="detail-value">Free</div>
+          </div>
+          <div class="detail tilt reveal delay-1">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div>
+            <div class="detail-label">Registration Deadline</div>
+            <div class="detail-value">20 December 2026</div>
+          </div>
+          <div class="detail tilt reveal delay-2">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div class="detail-label">Eligibility</div>
+            <div class="detail-value">Grades 7, 8 and 9</div>
+            <div class="detail-sub">5&ndash;6 interested students per school</div>
+          </div>
+          <div class="detail tilt reveal">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <div class="detail-label">Curriculum</div>
+            <div class="detail-value">WiDS Human Edge&trade;</div>
+          </div>
+          <div class="detail tilt reveal delay-1">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+            <div class="detail-label">Program</div>
+            <div class="detail-value">NextGen Experience</div>
+          </div>
+          <div class="detail tilt reveal delay-2">
+            <div class="detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div>
+            <div class="detail-label">Focus</div>
+            <div class="detail-value">AI-powered wildfire data analysis</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CURRICULUM ==================== -->
+    <section id="curriculum" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">The WiDS Human Edge&trade; curriculum</h2>
+          <p class="section-desc">The WiDS Inspire curriculum is designed to cultivate the next generation of data science and AI leaders. It introduces first-time learners to data science and AI using the WiDS Human Edge&trade; curriculum.</p>
+        </div>
+
+        <div class="curr-grid">
+          <article class="curr-card tilt reveal">
+            <div class="curr-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div class="kicker small">Who can participate?</div>
+            <p>We welcome enthusiastic students from Grades 7, 8 and 9 who are curious about Artificial Intelligence, Data Science and emerging technologies.</p>
+            <p>Each school can nominate 5&ndash;6 interested students.</p>
+            <p>No prior programming or technical knowledge is required.</p>
+          </article>
+
+          <article class="curr-card tilt featured reveal delay-1">
+            <div class="curr-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <div class="kicker small">Program focus</div>
+            <p>A NextGen Experience that introduces analytical thinking through Generative AI-assisted data analysis. Its core mission is to develop students' ability to:</p>
+            <ul class="mini-list">
+              <li>Think systematically</li>
+              <li>Collaborate effectively with AI tools</li>
+              <li>Analyze real-world problems</li>
+              <li>Understand stakeholder impacts</li>
+              <li>Communicate findings responsibly</li>
+              <li>Develop ethical reasoning and critical thinking</li>
+            </ul>
+          </article>
+
+          <article class="curr-card tilt reveal delay-2">
+            <div class="curr-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+            <div class="kicker small">Real-world dataset</div>
+            <p>Students use the WatchDuty wildfire data to analyze complex social systems, environmental impacts and stakeholder consequences, with Gemini AI-assisted data analysis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHAT STUDENTS GAIN ==================== -->
+    <section id="gains" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">What will students gain?</h2>
+        </div>
+
+        <div class="gain-grid">
+          <div class="gain-card tilt reveal">
+            <div class="gain-num">01</div>
+            <div class="gain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></div>
+            <h3>Critical Thinking</h3>
+            <p>Analyse information and ask meaningful questions.</p>
+          </div>
+          <div class="gain-card tilt reveal delay-1">
+            <div class="gain-num">02</div>
+            <div class="gain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div>
+            <h3>Complex Problem-Solving</h3>
+            <p>Explore real-world challenges using data.</p>
+          </div>
+          <div class="gain-card tilt reveal delay-2">
+            <div class="gain-num">03</div>
+            <div class="gain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Ethical Reasoning</h3>
+            <p>Understand the importance of responsible AI usage.</p>
+          </div>
+          <div class="gain-card tilt reveal">
+            <div class="gain-num">04</div>
+            <div class="gain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Communication &amp; Storytelling</h3>
+            <p>Interpret findings and present insights effectively.</p>
+          </div>
+          <div class="gain-card tilt reveal delay-1">
+            <div class="gain-num">05</div>
+            <div class="gain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="M6 7l4 3M18 7l-4 3M6 17l4-3M18 17l-4-3"/></svg></div>
+            <h3>Human-AI Collaboration</h3>
+            <p>Learn to work thoughtfully and effectively with AI tools.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEARNING EXPERIENCE ==================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="experience-panel reveal">
+          <canvas id="exp-canvas" aria-hidden="true"></canvas>
+          <div class="experience-inner">
+            <h2 class="section-title light">The learning experience</h2>
+            <p class="experience-tag">Data science begins with human judgment and ends with human impact.</p>
+            <ul class="exp-chips">
+              <li>AI-powered wildfire data analysis</li>
+              <li>Stakeholder analysis</li>
+              <li>Data exploration</li>
+              <li>Pattern recognition</li>
+              <li>Gemini AI-assisted analysis</li>
+              <li>Environmental justice storytelling</li>
+              <li>Collaborative group activities</li>
+              <li>Group presentations</li>
+              <li>Reflection and adaptation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== AGENDA ==================== -->
+    <section id="agenda" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Agenda</h2>
+          <p class="section-desc">Tuesday, 22 December 2026 &middot; 9:30 AM &ndash; 2:00 PM IST<br />Session timings will be announced.</p>
+        </div>
+
+        <div class="agenda reveal" id="agenda-widget">
+          <div class="agenda-list" role="tablist" aria-label="Agenda sessions">
+            <button class="agenda-tab active" role="tab" aria-selected="true" data-idx="0"><span class="at-num">01</span><span class="at-title">Opening</span></button>
+            <button class="agenda-tab" role="tab" aria-selected="false" data-idx="1"><span class="at-num">02</span><span class="at-title">Group Formation, Technology Setup and Mentor Introductions</span></button>
+            <button class="agenda-tab" role="tab" aria-selected="false" data-idx="2"><span class="at-num">03</span><span class="at-title">AI-Powered Wildfire Data Analysis Activity</span></button>
+            <button class="agenda-tab" role="tab" aria-selected="false" data-idx="3"><span class="at-num">04</span><span class="at-title">Lunch and Group Presentation Preparation</span></button>
+            <button class="agenda-tab" role="tab" aria-selected="false" data-idx="4"><span class="at-num">05</span><span class="at-title">Group Presentations</span></button>
+            <button class="agenda-tab" role="tab" aria-selected="false" data-idx="5"><span class="at-num">06</span><span class="at-title">Celebrate! Certificates and Recognitions</span></button>
+          </div>
+
+          <div class="agenda-panels">
+            <div class="agenda-panel active" role="tabpanel">
+              <div class="ap-num">01</div>
+              <h3>Opening</h3>
+              <ul><li>Welcome and introduction</li><li>Inspire interest in wildfire impact and the environment</li></ul>
+            </div>
+            <div class="agenda-panel" role="tabpanel">
+              <div class="ap-num">02</div>
+              <h3>Group Formation, Technology Setup and Mentor Introductions</h3>
+              <ul><li>Formation of student groups</li><li>Introduction of mentors to their assigned groups</li><li>Technology and device setup</li><li>Configure Gemini AI access on student devices</li></ul>
+            </div>
+            <div class="agenda-panel" role="tabpanel">
+              <div class="ap-num">03</div>
+              <h3>AI-Powered Wildfire Data Analysis Activity</h3>
+              <ul><li>Students collaborate on AI-powered wildfire data analysis</li><li>Stakeholder analysis</li><li>Data exploration</li><li>Pattern recognition</li><li>Environmental justice storytelling</li><li>Mentor-guided analysis and learning</li></ul>
+            </div>
+            <div class="agenda-panel" role="tabpanel">
+              <div class="ap-num">04</div>
+              <h3>Lunch and Group Presentation Preparation</h3>
+              <ul><li>Lunch break</li><li>Student groups work on their presentations</li><li>Mentors guide students in organizing their findings and communicating insights</li></ul>
+            </div>
+            <div class="agenda-panel" role="tabpanel">
+              <div class="ap-num">05</div>
+              <h3>Group Presentations</h3>
+              <ul><li>Students present their wildfire data analysis</li><li>Groups communicate their findings, stakeholder insights and conclusions</li></ul>
+            </div>
+            <div class="agenda-panel" role="tabpanel">
+              <div class="ap-num">06</div>
+              <h3>Celebrate! Certificates and Recognitions</h3>
+              <ul><li>Celebrate student participation and learning</li><li>Certificate distribution</li><li>Recognition of participants</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REGISTRATION ==================== -->
+    <section id="register" class="section">
+      <div class="container">
+        <div class="register-card reveal">
+          <div class="register-glow" aria-hidden="true"></div>
+          <div class="register-text">
+            <div class="kicker on-dark">Registration</div>
+            <h2 class="section-title light left">Register for WiDS Inspire 2026</h2>
+            <ul class="reg-list">
+              <li>Free participation</li>
+              <li>5&ndash;6 nominated students per school</li>
+              <li>Eligible grades: 7, 8 and 9</li>
+              <li>Registration deadline: 20 December 2026</li>
+            </ul>
+            <p>Schools are encouraged to nominate interested students and complete their registration before the deadline.</p>
+          </div>
+          <div class="register-action">
+            <a class="btn btn-light btn-lg magnetic" href="https://docs.google.com/forms/d/e/1FAIpQLSck5konhhinsWqsevjd_uT1TSxP0O97c86Z_Bv26lVUZH3sow/viewform?usp=dialog" target="_blank" rel="noopener">
+              <span>Register now ↗</span><span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMMITTEE ==================== -->
+    <section id="committee" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">Committee</div>
+          <h2 class="section-title">WiDS Committee</h2>
+        </div>
+
+        <div class="committee-tabs-wrap reveal">
+          <div class="committee-tabs" id="committee-tabs" role="tablist" aria-label="Committee groups">
+            <span class="ct-slider" id="ct-slider" aria-hidden="true"></span>
+            <button class="ct-btn active" role="tab" aria-selected="true" data-group="advisors">Advisory Committee</button>
+            <button class="ct-btn" role="tab" aria-selected="false" data-group="ambassador">Ambassador</button>
+            <button class="ct-btn" role="tab" aria-selected="false" data-group="co-ambassadors">Co-Ambassadors</button>
+            <button class="ct-btn" role="tab" aria-selected="false" data-group="organizing">Organizing Committee</button>
+          </div>
+        </div>
+
+        <div class="committee-groups">
+          <div class="c-group active" id="committee-advisors" data-group="advisors" role="tabpanel">
+            <h3 class="c-group-title">Advisory Committee</h3>
+            <div class="people">
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/uma-mudenagudi.webp" alt="Dr. Uma Mudenagudi" loading="lazy" /></div><figcaption>Dr. Uma Mudenagudi</figcaption></figure>
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/meena-s-m.webp" alt="Dr. Meena S. M" loading="lazy" /></div><figcaption>Dr. Meena S. M</figcaption></figure>
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/vijayalakshmi-m.webp" alt="Dr. Vijayalakshmi M" loading="lazy" /></div><figcaption>Dr. Vijayalakshmi M</figcaption></figure>
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/narayan-d-g.webp" alt="Dr. Narayan D G" loading="lazy" /></div><figcaption>Dr. Narayan D G</figcaption></figure>
+            </div>
+          </div>
+          <div class="c-group" id="committee-ambassador" data-group="ambassador" role="tabpanel">
+            <h3 class="c-group-title">Ambassador</h3>
+            <div class="people">
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/neha-tarannum.webp" alt="Prof. Neha Tarannum" loading="lazy" /></div><figcaption>Prof. Neha Tarannum</figcaption></figure>
+            </div>
+          </div>
+          <div class="c-group" id="committee-co-ambassadors" data-group="co-ambassadors" role="tabpanel">
+            <h3 class="c-group-title">Co-Ambassadors</h3>
+            <div class="people">
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/priyadarshini-patil.webp" alt="Prof. Priyadarshini Patil" loading="lazy" /></div><figcaption>Prof. Priyadarshini Patil</figcaption></figure>
+              <figure class="person"><div class="avatar"><div class="initials" aria-hidden="true">SV</div></div><figcaption>Prof. Sneha Varur</figcaption></figure>
+            </div>
+          </div>
+          <div class="c-group" id="committee-organizing" data-group="organizing" role="tabpanel">
+            <h3 class="c-group-title">Organizing Committee</h3>
+            <div class="people">
+              <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/sujatha-c.webp" alt="Dr. Sujata C" loading="lazy" /></div><figcaption>Dr. Sujata C</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLOSING ==================== -->
+    <section class="section closing">
+      <div class="container">
+        <div class="closing-inner reveal">
+          <h2 class="closing-title">Be Curious. <span>Think Critically.</span> <span class="text-gradient">Shape the Future!</span></h2>
+          <p>Join us at KLE Technological University to discover how Data Science and Artificial Intelligence can transform the way we understand the world.</p>
+          <p>Let's inspire young minds to think creatively, collaborate responsibly with AI and become future-ready innovators!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <img class="brand-wids" src="https://widskle.vercel.app/branding/wids-hubballi-logo-light.png" alt="Women in Data Science Worldwide, Hubballi logo" />
+            <img class="brand-kle" src="https://widskle.vercel.app/branding/kletech-logo.png" alt="KLE Technological University logo" />
+          </a>
+          <div class="footer-heading">Organised by</div>
+          <p>Department of Computer Science and Engineering<br />KLE Technological University<br />Hubballi, Karnataka, India</p>
+          <p class="footer-name">WiDS KLE Tech</p>
+        </div>
+        <div>
+          <div class="footer-heading">Official websites</div>
+          <ul class="footer-list">
+            <li><a href="https://www.widsworldwide.org/" target="_blank" rel="noopener">WiDS Worldwide ↗<span class="sr-only">(opens in a new tab)</span></a></li>
+            <li><a href="https://www.kletech.ac.in/" target="_blank" rel="noopener">KLE Technological University ↗<span class="sr-only">(opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-list">
+            <li><a href="tel:+919731455956">Phone: +91 97314 55956</a></li>
+            <li><a href="https://wa.me/919483455174" target="_blank" rel="noopener">WhatsApp: +91 94834 55174<span class="sr-only">(opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Follow</div>
+          <p>To be announced</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WiDS KLE Tech. All rights reserved.</span>
+        <span>Women in Data Science (WiDS) Worldwide &middot; KLE Tech</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"></path></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
