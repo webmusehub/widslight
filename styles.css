@@ -299,21 +299,6 @@ ul { list-style: none; }
 .callout-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--grad); color: #fff; }
 
 /* ---------- Why ---------- */
-.check-list { max-width: 760px; margin: 0 auto 56px; display: grid; gap: 14px; }
-.check-list li {
-  position: relative; padding: 16px 20px 16px 58px; border-radius: var(--radius-sm);
-  background: #fff; border: 1px solid var(--border); box-shadow: var(--shadow-xs); font-weight: 600; color: var(--ink-2);
-  transition: transform 0.3s var(--ease), box-shadow 0.3s ease, border-color 0.3s ease;
-}
-.check-list li:hover { transform: translateX(6px); border-color: rgba(124, 58, 237, 0.3); box-shadow: var(--shadow-sm); }
-.check-list li::before {
-  content: ""; position: absolute; left: 18px; top: 50%; width: 24px; height: 24px; margin-top: -12px; border-radius: 50%;
-  background: var(--grad) center/14px no-repeat;
-}
-.check-list li::after {
-  content: ""; position: absolute; left: 26px; top: 50%; width: 6px; height: 11px; margin-top: -7px;
-  border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg);
-}
 .past-events {
   display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
   max-width: 900px; margin: 0 auto; padding: 26px 30px; border-radius: var(--radius-lg);
