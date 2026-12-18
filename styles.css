@@ -528,6 +528,7 @@ ul { list-style: none; }
 .person:hover .avatar::after { opacity: 1; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .person figcaption { margin-top: 16px; font-weight: 800; font-size: 15px; letter-spacing: -0.01em; }
+.person figcaption .role { display: block; margin-top: 4px; font-weight: 500; font-size: 13px; letter-spacing: 0; color: var(--ink-3); }
 
 /* ---------- Closing ---------- */
 .closing { text-align: center; padding: 120px 0; overflow: hidden; }
