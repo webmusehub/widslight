@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -358,32 +358,32 @@
           </div>
 
           <div class="agenda-panels">
-            <div class="agenda-panel active" role="tabpanel">
+            <div class="agenda-panel active">
               <div class="ap-num">01</div>
               <h3>Opening</h3>
               <ul><li>Welcome and introduction</li><li>Inspire interest in wildfire impact and the environment</li></ul>
             </div>
-            <div class="agenda-panel" role="tabpanel">
+            <div class="agenda-panel">
               <div class="ap-num">02</div>
               <h3>Group Formation, Technology Setup and Mentor Introductions</h3>
               <ul><li>Formation of student groups</li><li>Introduction of mentors to their assigned groups</li><li>Technology and device setup</li><li>Configure Gemini AI access on student devices</li></ul>
             </div>
-            <div class="agenda-panel" role="tabpanel">
+            <div class="agenda-panel">
               <div class="ap-num">03</div>
               <h3>AI-Powered Wildfire Data Analysis Activity</h3>
               <ul><li>Students collaborate on AI-powered wildfire data analysis</li><li>Stakeholder analysis</li><li>Data exploration</li><li>Pattern recognition</li><li>Environmental justice storytelling</li><li>Mentor-guided analysis and learning</li></ul>
             </div>
-            <div class="agenda-panel" role="tabpanel">
+            <div class="agenda-panel">
               <div class="ap-num">04</div>
               <h3>Lunch and Group Presentation Preparation</h3>
               <ul><li>Lunch break</li><li>Student groups work on their presentations</li><li>Mentors guide students in organizing their findings and communicating insights</li></ul>
             </div>
-            <div class="agenda-panel" role="tabpanel">
+            <div class="agenda-panel">
               <div class="ap-num">05</div>
               <h3>Group Presentations</h3>
               <ul><li>Students present their wildfire data analysis</li><li>Groups communicate their findings, stakeholder insights and conclusions</li></ul>
             </div>
-            <div class="agenda-panel" role="tabpanel">
+            <div class="agenda-panel">
               <div class="ap-num">06</div>
               <h3>Celebrate! Certificates and Recognitions</h3>
               <ul><li>Celebrate student participation and learning</li><li>Certificate distribution</li><li>Recognition of participants</li></ul>
@@ -426,18 +426,9 @@
           <h2 class="section-title">WiDS Committee</h2>
         </div>
 
-        <div class="committee-tabs-wrap reveal">
-          <div class="committee-tabs" id="committee-tabs" role="tablist" aria-label="Committee groups">
-            <span class="ct-slider" id="ct-slider" aria-hidden="true"></span>
-            <button class="ct-btn active" role="tab" aria-selected="true" data-group="advisors">Advisory Committee</button>
-            <button class="ct-btn" role="tab" aria-selected="false" data-group="ambassador">Ambassador</button>
-            <button class="ct-btn" role="tab" aria-selected="false" data-group="co-ambassadors">Co-Ambassadors</button>
-            <button class="ct-btn" role="tab" aria-selected="false" data-group="organizing">Organizing Committee</button>
-          </div>
-        </div>
 
         <div class="committee-groups">
-          <div class="c-group active" id="committee-advisors" data-group="advisors" role="tabpanel">
+          <div class="c-group reveal" id="committee-advisors" data-group="advisors">
             <h3 class="c-group-title">Advisory Committee</h3>
             <div class="people">
               <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/uma-mudenagudi.webp" alt="Dr. Uma Mudenagudi" loading="lazy" /></div><figcaption>Dr. Uma Mudenagudi<span class="role">Dean, R&amp;D</span></figcaption></figure>
@@ -446,20 +437,20 @@
               <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/narayan-d-g.webp" alt="Dr. Narayan D G" loading="lazy" /></div><figcaption>Dr. Narayan D G<span class="role">HoD, Dept of CSE-AI</span></figcaption></figure>
             </div>
           </div>
-          <div class="c-group" id="committee-ambassador" data-group="ambassador" role="tabpanel">
+          <div class="c-group reveal" id="committee-ambassador" data-group="ambassador">
             <h3 class="c-group-title">Ambassador</h3>
             <div class="people">
               <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/neha-tarannum.webp" alt="Prof. Neha Tarannum" loading="lazy" /></div><figcaption>Prof. Neha Tarannum<span class="role">Faculty, Dept of CSE</span></figcaption></figure>
             </div>
           </div>
-          <div class="c-group" id="committee-co-ambassadors" data-group="co-ambassadors" role="tabpanel">
+          <div class="c-group reveal" id="committee-co-ambassadors" data-group="co-ambassadors">
             <h3 class="c-group-title">Co-Ambassadors</h3>
             <div class="people">
               <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/priyadarshini-patil.webp" alt="Prof. Priyadarshini Patil" loading="lazy" /></div><figcaption>Prof. Priyadarshini Patil</figcaption></figure>
               <figure class="person"><div class="avatar"><div class="initials" aria-hidden="true">SV</div></div><figcaption>Prof. Sneha Varur</figcaption></figure>
             </div>
           </div>
-          <div class="c-group" id="committee-organizing" data-group="organizing" role="tabpanel">
+          <div class="c-group reveal" id="committee-organizing" data-group="organizing">
             <h3 class="c-group-title">Organizing Committee</h3>
             <div class="people">
               <figure class="person"><div class="avatar"><img src="https://widskle.vercel.app/images/committee/sujatha-c.webp" alt="Dr. Sujata C" loading="lazy" /></div><figcaption>Dr. Sujata C<span class="role">Faculty, Dept of CSE</span></figcaption></figure>
@@ -524,6 +515,6 @@
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"></path></svg>
   </button>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

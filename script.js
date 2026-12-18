@@ -158,38 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      // ---------- 7. Committee tabs with sliding pill ----------
-      const ctWrap = document.getElementById('committee-tabs');
-      const ctSlider = document.getElementById('ct-slider');
-      const ctBtns = Array.from(document.querySelectorAll('.ct-btn'));
-      const cGroups = Array.from(document.querySelectorAll('.c-group'));
-      function placeSlider(btn) {
-        if (!ctWrap || !ctSlider || !btn) return;
-        const wr = ctWrap.getBoundingClientRect();
-        const br = btn.getBoundingClientRect();
-        ctSlider.style.width = br.width + 'px';
-        ctSlider.style.height = br.height + 'px';
-        ctSlider.style.transform = `translate(${br.left - wr.left}px, ${br.top - wr.top - 6}px)`;
-      }
-      ctBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          ctBtns.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-selected', String(b === btn)); });
-          cGroups.forEach(g => g.classList.toggle('active', g.dataset.group === btn.dataset.group));
-          placeSlider(btn);
-        });
-      });
-      const ctActive = () => document.querySelector('.ct-btn.active');
-      requestAnimationFrame(() => placeSlider(ctActive()));
-      window.addEventListener('resize', () => placeSlider(ctActive()));
-      if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { placeSlider(ctActive()); onScroll(); });
-
-      // Deep links such as #committee-ambassador open the right group
-      function openGroupFromHash() {
-        const g = cGroups.find(x => '#' + x.id === location.hash);
-        if (g) { const b = ctBtns.find(x => x.dataset.group === g.dataset.group); if (b) b.click(); }
-      }
-      window.addEventListener('hashchange', openGroupFromHash);
-      openGroupFromHash();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(onScroll);
 
       // ---------- 8. Learning-experience constellation ----------
       const expCanvas = document.getElementById('exp-canvas');
