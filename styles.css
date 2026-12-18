@@ -548,10 +548,10 @@ ul { list-style: none; }
 /* ---------- Responsive ---------- */
 /* ---------- Justified body text ---------- */
 .intro-card p, .split-body > p, .curr-card p, .gain-card p, .register-text p, .footer-brand p {
-  text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
+  text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual;
 }
 .section-desc, .closing-inner p, .experience-tag {
-  text-align: justify; text-align-last: center; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
+  text-align: justify; text-align-last: center; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual;
 }
 @media (max-width: 600px) {
   .section-desc, .closing-inner p, .experience-tag { text-align: center; }
