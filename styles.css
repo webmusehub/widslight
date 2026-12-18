@@ -314,22 +314,9 @@ ul { list-style: none; }
   content: ""; position: absolute; left: 26px; top: 50%; width: 6px; height: 11px; margin-top: -7px;
   border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg);
 }
-.journey { display: grid; grid-template-columns: 1fr 120px 1fr; align-items: center; max-width: 900px; margin: 0 auto; }
-.journey-card {
-  position: relative; padding: 34px 30px; border-radius: var(--radius-lg); background: #fff; border: 1px solid var(--border);
-  box-shadow: var(--shadow-md); text-align: center; overflow: hidden;
-}
-.journey-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--grad); }
-.journey-label { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); }
-.journey-value { margin-top: 8px; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; }
-.journey-card .journey-value { background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.journey-flow { position: relative; height: 2px; margin: 0 12px; background: rgba(124, 58, 237, 0.2); overflow: hidden; }
-.journey-flow::after { content: ""; position: absolute; right: -2px; top: -5px; border: 6px solid transparent; border-left: 8px solid var(--pink); }
-.journey-flow span { position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, var(--violet), var(--pink)); animation: flow 2.2s linear infinite; }
-@keyframes flow { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
 .past-events {
   display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
-  max-width: 900px; margin: 56px auto 0; padding: 26px 30px; border-radius: var(--radius-lg);
+  max-width: 900px; margin: 0 auto; padding: 26px 30px; border-radius: var(--radius-lg);
   background: #fff; border: 1px dashed rgba(124, 58, 237, 0.35);
 }
 .past-events .kicker { margin-bottom: 8px; }
@@ -568,11 +555,6 @@ ul { list-style: none; }
   .nav-links, .nav-cta { display: none; }
   .mobile-toggle { display: flex; }
   .split { grid-template-columns: 1fr; gap: 28px; }
-  .journey { grid-template-columns: 1fr; gap: 0; }
-  .journey-flow { width: 2px; height: 56px; margin: 0 auto; }
-  .journey-flow span { width: 100%; height: 40%; background: linear-gradient(180deg, transparent, var(--violet), var(--pink)); animation: flowV 2.2s linear infinite; }
-  .journey-flow::after { right: auto; left: -5px; top: auto; bottom: -2px; border: 6px solid transparent; border-top: 8px solid var(--pink); }
-  @keyframes flowV { from { transform: translateY(-100%); } to { transform: translateY(260%); } }
   .register-card { grid-template-columns: 1fr; padding: 48px 32px; }
   .experience-panel { padding: 56px 24px; }
 }
