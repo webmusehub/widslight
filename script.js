@@ -160,6 +160,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(onScroll);
 
+      // ---------- Past event flyers (lightbox) ----------
+      const flyerDialog = document.getElementById('flyer-dialog');
+      if (flyerDialog && typeof flyerDialog.showModal === 'function') {
+        const pages = flyerDialog.querySelectorAll('.flyer-pages');
+        document.querySelectorAll('[data-flyer]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            pages.forEach(p => { p.hidden = p.dataset.year !== btn.dataset.flyer; });
+            flyerDialog.showModal();
+            flyerDialog.scrollTop = 0;
+            document.body.style.overflow = 'hidden';
+          });
+        });
+        flyerDialog.querySelector('.flyer-close').addEventListener('click', () => flyerDialog.close());
+        flyerDialog.addEventListener('click', (e) => { if (e.target === flyerDialog) flyerDialog.close(); });
+        flyerDialog.addEventListener('close', () => { document.body.style.overflow = ''; });
+      } else {
+        document.querySelectorAll('[data-flyer]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const img = document.querySelector('.flyer-pages[data-year="' + btn.dataset.flyer + '"] img');
+            if (img) window.open(img.getAttribute('src'), '_blank', 'noopener');
+          });
+        });
+      }
+
       // ---------- 8. Learning-experience constellation ----------
       const expCanvas = document.getElementById('exp-canvas');
       if (expCanvas) {

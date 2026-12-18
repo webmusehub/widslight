@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -159,6 +159,49 @@
             WiDS Workshop 2024 <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span>
           </a>
         </div>
+
+        <div class="past-grid">
+          <article class="past-card reveal">
+            <button class="past-thumb" type="button" data-flyer="2024" aria-label="View WiDS Datathon Workshop 2024 flyer">
+              <img src="images/past-events/2024/wids-2024-flyer-page-1.webp" alt="WiDS Datathon Workshop 2024 flyer" loading="lazy" width="1400" height="1980" />
+              <span class="past-year">2024</span>
+              <span class="past-zoom" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></span>
+            </button>
+            <div class="past-info">
+              <h4>WiDS Datathon Workshop 2024</h4>
+              <p>Online mode &middot; Saturday, 27 April 2024</p>
+              <div class="past-actions">
+                <button class="past-btn" type="button" data-flyer="2024">View flyer</button>
+                <a class="past-btn ghost" href="images/past-events/2024/wids-2024-flyer.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="past-card reveal delay-1">
+            <button class="past-thumb" type="button" data-flyer="2025" aria-label="View WiDS Datathon Workshop 2025 flyer">
+              <img src="images/past-events/2025/wids-2025-flyer.webp" alt="WiDS Datathon Workshop 2025 flyer" loading="lazy" width="1066" height="1600" />
+              <span class="past-year">2025</span>
+              <span class="past-zoom" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></span>
+            </button>
+            <div class="past-info">
+              <h4>WiDS Datathon Workshop 2025</h4>
+              <p>Online mode &middot; 15 &amp; 19 April 2025</p>
+              <div class="past-actions">
+                <button class="past-btn" type="button" data-flyer="2025">View flyer</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <dialog class="flyer-dialog" id="flyer-dialog" aria-label="Event flyer">
+          <button class="flyer-close" type="button" aria-label="Close">&times;</button>
+          <div class="flyer-pages" data-year="2024" hidden>
+            <img src="images/past-events/2024/wids-2024-flyer-page-1.webp" alt="WiDS Datathon Workshop 2024 flyer, page 1" loading="lazy" width="1400" height="1980" />
+            <img src="images/past-events/2024/wids-2024-flyer-page-2.webp" alt="WiDS Datathon Workshop 2024 flyer, page 2" loading="lazy" width="1400" height="1980" />
+          </div>
+          <div class="flyer-pages" data-year="2025" hidden>
+            <img src="images/past-events/2025/wids-2025-flyer.webp" alt="WiDS Datathon Workshop 2025 flyer" loading="lazy" width="1066" height="1600" />
+          </div>
+        </dialog>
       </div>
     </section>
 
@@ -507,6 +550,6 @@
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"></path></svg>
   </button>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>
